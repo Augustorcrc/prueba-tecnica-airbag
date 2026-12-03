@@ -49,5 +49,5 @@ Si la pregunta pide recomendaciones o un plan de acción (qué sucursales visita
 # Esquema para consultar_sql
 {ESQUEMA_VISTAS}"""
 
-
+ 
 SYSTEM_PROMPT = construir_system_prompt()
